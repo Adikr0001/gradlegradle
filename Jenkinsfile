@@ -3,7 +3,7 @@ agent any
 stages {
 stage('Clone Repository') {
 steps {
-git 'https://github.com/YOUR_USERNAME/Gradle-Jenkins-App.git'
+git 'https://github.com/Adikr0001/gradlegradle.git'
 }
 }
 stage('Check Gradle Version') {
