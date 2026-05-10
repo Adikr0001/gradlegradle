@@ -10,10 +10,10 @@ stage('Check Gradle Version') {
 steps { sh 'gradle -version' }
 }
 stage('Build Project') {
-steps { sh 'gradle build' }
+steps { sh './gradlew build' }
 }
 stage('Run Tests') {
-steps { sh 'gradle test' }
+steps { sh './gradlew test' }
 }
 stage('Run Application') {
 steps { sh 'gradle run' }
