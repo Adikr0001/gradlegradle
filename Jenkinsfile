@@ -7,7 +7,7 @@ git branch:'main',url:'https://github.com/Adikr0001/gradlegradle.git'
 }
 }
 stage('Check Gradle Version') {
-steps { sh 'gradle -version' }
+steps { sh './gradlew -version' }
 }
 stage('Build Project') {
 steps { sh './gradlew build' }
@@ -16,10 +16,10 @@ stage('Run Tests') {
 steps { sh './gradlew test' }
 }
 stage('Run Application') {
-steps { sh 'gradle run' }
+steps { sh './gradlew run' }
 }
 stage('Custom Task') {
-steps { sh 'gradle display' }
+steps { sh './gradlew display' }
 }
 stage('Custom Message') {
 steps {
